@@ -1,0 +1,810 @@
+:root {
+    --main-color: #977a07;
+    --primary-color: #0f172a;
+    --text-color: #ffdc4f;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+::selection {
+    color: var(--text-color);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header {
+    background-color: var(--main-color);
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+
+h1 {
+    color: white;
+    font-size: 30px;
+    text-transform: capitalize;
+}
+
+ul {
+    list-style: none;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    font-size: 20px;
+    text-transform: capitalize;
+}
+
+ul a {
+    color: white;
+}
+
+ul a:hover {
+    color: var(--text-color);
+}
+
+.gives {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    text-transform: capitalize;
+}
+
+.gives a {
+    color: white;
+    border: 1px solid;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 20px;
+}
+
+
+.gives span a {
+    background-color: var(--text-color);
+    border: none;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 20px;
+    line-height: 30px;
+}
+
+
+.menu {
+    font-size: 40px;
+    color: white;
+    background: none;
+    border: none;
+    display: none;
+}
+
+@media (max-width: 1199px) {
+
+    h1 {
+        font-size: 25px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .gives a {
+        font-size: 15px;
+    }
+
+    .gives span a {
+        font-size: 15px;
+    }
+
+    .menu {
+        display: block;
+    }
+}
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .gives {
+        visibility: hidden;
+    }
+
+    .menu {
+        font-size: 30px;
+    }
+}
+
+.worshipe {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.479), rgba(1, 1, 37, 0.904)), url("prase1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.plan {
+    padding-top: 50px;
+    position: relative;
+}
+
+.arrow-up a {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1;
+    border-radius: 20px;
+    background-color: var(--main-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90px;
+    height: 90px;
+    font-size: 40px;
+    color: white;
+}
+
+.plan h1 {
+    font-size: 60px;
+    line-height: 50px;
+    padding-bottom: 40px;
+}
+
+.plan p {
+    color: white;
+    font-size: 20px;
+    padding-bottom: 40px;
+}
+
+.worship-details {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-size: 20px;
+    text-transform: capitalize;
+    padding-bottom: 40px;
+}
+
+.worship-details .a-tag {
+    background-color: var(--main-color);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.worship-details .a-tag:hover {
+    background-color: #facc15af;
+}
+
+.watch-online {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 2px solid;
+    border-color: rgba(255, 255, 255, 0.322);
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition: 1ms;
+}
+
+.watch-online i {
+    color: var(--text-color);
+}
+
+.watch-online:hover {
+    border-color: white;
+    background-color: rgba(255, 255, 255, 0.103);
+}
+
+.watch-online .atag-2 {
+    color: white;
+}
+
+.worship-details span {
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.join-us {
+    display: block;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.116);
+    width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    overflow: hidden;
+
+}
+
+.join-us h1 {
+    padding-bottom: 20px;
+    text-transform: capitalize;
+    font-size: 25px;
+}
+
+.time {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding-bottom: 10px;
+    animation: slide 4s linear;
+}
+
+@keyframes slide {
+
+    from{
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(0%);
+    }
+}
+
+.time h2 {
+    color: var(--text-color);
+    padding-bottom: 10px;
+    text-transform: capitalize;
+    font-size: 25px;
+}
+
+.time h3 {
+    font-size: 20px;
+    text-transform: capitalize;
+    padding-bottom: 10px;
+    color: white;
+}
+
+.time h4 {
+    color: var(--text-color);
+    font-size: 20px;
+}
+
+.down-arrow {
+    font-size: 30px;
+    color: rgba(255, 255, 255, 0.404);
+    animation: bounce-two 1s infinite;
+    padding-top: 20px;
+}
+
+@keyframes bounce-two {
+    0% {
+        transform: translateY(15px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+@media (max-width: 1199px) {
+    .plan {
+        padding-top: 100px;
+    }
+
+    .plan p {
+        font-size: 25px;
+        padding: 40px;
+    }
+
+    .arrow-up a {
+        width: 70px;
+        height: 70px;
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .worshipe {
+        padding-bottom: 20px;
+    }
+
+    .time div {
+        border-top: 1px solid rgba(255, 255, 255, 0.212);
+        padding: 5px;
+    }
+
+    .plan {
+        padding-top: 30px;
+    }
+
+    .plan h1 {
+        font-size: 35px;
+        padding-bottom: 10px;
+    }
+
+    .plan p {
+        padding: 20px;
+        font-size: 22px;
+    }
+
+    .worship-details {
+        display: grid;
+        grid-template-columns: 1fr;
+        margin: 20px;
+        padding-bottom: 10px;
+    }
+
+    .watch-online {
+        display: block;
+    }
+
+    .time {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .join-us {
+        width: unset;
+        margin: 25px;
+        border-top: 3px solid var(--main-color);
+    }
+
+    .join-us h1 {
+        font-size: 30px;
+    }
+
+
+    .down-arrow {
+        font-size: 30px;
+        padding-top: unset;
+    }
+
+    .arrow-up a {
+        display: none;
+    }
+}
+
+.service {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #0f172a;
+    text-align: center;
+}
+
+.service h1 {
+    padding-top: 100px;
+    text-transform: capitalize;
+    font-size: 50px;
+}
+
+.service p {
+    color: rgba(255, 255, 255, 0.507);
+    padding-top: 20px;
+    font-size: 24px;
+}
+
+.service-details {
+    display: flex;
+    gap: 30px;
+    padding: 50px;
+}
+
+.timer {
+    background-color: #14244986;
+    color: white;
+    border-radius: 20px;
+    padding: 30px;
+    text-transform: capitalize;
+    transition: all 3ms;
+}
+
+.timer:hover {
+    box-shadow: 0px 0px 8px 0px gray;
+}
+
+.i-tag {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 40px;
+    animation: rotate 3s ease 2s infinite;
+}
+
+@keyframes rotate {
+    to {
+        transform: rotateY(360deg);
+    }
+}
+
+.timer h5 {
+    color: var(--text-color);
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+
+.timer h2 {
+    font-size: 30px;
+    padding-bottom: 10px;
+}
+
+.timer h3 {
+    color: var(--text-color);
+    font-size: 25px;
+}
+
+.timer p {
+    font-size: 20px;
+}
+
+.play-your-visit a {
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 20px;
+    background-color: var(--main-color);
+}
+
+.play-your-visit a:hover {
+    background-color: var(--text-color);
+}
+
+@media (max-width: 1199px) {
+
+    .service {
+        padding-bottom: 30px;
+    }
+
+    .timer p {
+        font-size: 25px;
+    }
+
+    .service-details {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .service p {
+        font-size: 20px;
+    }
+
+    .timer h2 {
+        font-size: 20px;
+    }
+
+    .timer h3 {
+        font-size: 20px;
+    }
+
+    .timer p {
+        font-size: 16px;
+        line-height: 25px;
+    }
+}
+
+.what-we-are {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #0f172a;
+}
+
+.we-details {
+    display: flex;
+    padding: 50px;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.we-details img {
+    border-radius: 20px;
+    filter: brightness(0.5);
+}
+
+.we-details h3 {
+    color: var(--main-color);
+    font-size: 20px;
+}
+
+.we-details h1 {
+    font-size: 45px;
+}
+
+.we-details p {
+    font-size: 20px;
+    margin-bottom: 25px;
+    color: rgba(255, 255, 255, 0.438);
+    line-height: 20px;
+}
+
+.we-details a {
+    border: 2px solid;
+    border-color: #cca610;
+    color: var(--main-color);
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: ease 1s;
+    text-transform: capitalize;
+}
+
+.we-details a:hover {
+    color: white;
+    background-color: var(--main-color);
+}
+
+@media (max-width: 1199px) {
+    .we-details {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .we-details img {
+        width: 100%;
+    }
+
+    .we-details p {
+        font-size: 20px;
+    }
+}
+
+.belive {
+    width: 100%;
+    min-height: 50vh;
+    background-color: var(--primary-color);
+}
+
+.belive h1 {
+    text-align: center;
+    color: white;
+    padding-bottom: 40px;
+    font-size: 40px;
+}
+
+.belive-details {
+    display: flex;
+    gap: 30px;
+    padding: 30px;
+}
+
+.cross {
+    background-color: #14244986;
+    padding: 30px;
+    border-radius: 20px;
+    color: white;
+}
+
+.cross h2 {
+    background-color: var(--main-color);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+.cross h3 {
+    padding-top: 20px;
+    text-transform: capitalize;
+    font-size: 30px;
+}
+
+.cross p {
+    color: rgba(255, 255, 255, 0.336);
+    font-size: 15px;
+    padding-top: 15px;
+}
+
+@media (max-width: 1199px) {
+    .belive-details {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .cross p {
+        font-size: 20px;
+    }
+}
+
+.event {
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgb(0, 0, 12);
+    padding: 40px;
+}
+
+.events {
+    text-align: center;
+    padding-top: 100px;
+    text-transform: capitalize;
+}
+
+.event h1 {
+    font-size: 50px;
+    padding-bottom: 20px;
+}
+
+.events p {
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.5);
+    padding-bottom: 30px;
+}
+
+.event-details {
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.date {
+    background-color: var(--main-color);
+    height: 500px;
+    width: 700px;
+    border-radius: 20px;
+    padding: 30px;
+    padding-top: 40px;
+}
+
+.date p {
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.719);
+    text-transform: capitalize;
+    padding-bottom: 50px;
+}
+
+.date a {
+    color: var(--main-color);
+    font-size: 20px;
+    background-color: rgb(255, 255, 255);
+    padding: 10px 15px;
+    color: var(--main-color);
+    border-radius: 10px;
+    text-transform: capitalize;
+}
+
+.date a:hover {
+    background-color: rgba(248, 243, 243, 0.774);
+}
+
+.date h2 {
+    font-size: 40px;
+    text-transform: capitalize;
+    padding-bottom: 30px;
+}
+
+.dates {
+    display: flex;
+    gap: 10px;
+    text-transform: capitalize;
+    padding-bottom: 30px;
+}
+
+.dates i {
+    font-size: 20px;
+    color: var(--text-color);
+}
+
+
+.community-details {
+    background-color: #0f172a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.community-details img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    /* transition: all 2s; */
+}
+
+.community-details h3 {
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+
+.famous {
+    padding-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.famous h2 {
+    text-transform: capitalize;
+}
+
+.famous i {
+    color: var(--text-color);
+    font-size: 20px;
+}
+
+.community-details p {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.534);
+}
+
+@media (max-width: 1199px) {
+    .event-details {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .date {
+        width: 100%;
+    }
+
+
+}
+
+@media (max-width: 600px) {
+
+    .event h1 {
+        font-size: 35px;
+    }
+
+    .community-details {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .date h2 {
+        font-size: 28px;
+    }
+
+    .date p {
+        font-size: 17px;
+    }
+
+
+    .date a {
+        font-size: 17px;
+    }
+
+    .dates {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+
+    .famous {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .date {
+        padding-top: 30px;
+    }
+
+}
